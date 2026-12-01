@@ -1,6 +1,6 @@
 # Nenets Autonomous Okrug: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 10 versions, from 2026-02-18 (latest in force: 2026-11-26) · <http://publication.pravo.gov.ru/documents/block/region83>
+Законы 2026 · 11 versions, from 2026-02-18 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region83>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -76,3 +76,4 @@
 | Закон № 232-оз | [232-oz.md](232-oz.md) | 1 | 2026-11-26 |
 | Закон № 233-оз | [233-oz.md](233-oz.md) | 1 | 2026-11-26 |
 | Закон № 237-оз | [237-oz.md](237-oz.md) | 1 | 2026-11-26 |
+| Закон № 239-оз | [239-oz.md](239-oz.md) | 1 | 2026-11-30 |
