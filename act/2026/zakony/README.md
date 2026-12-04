@@ -1,6 +1,6 @@
 # Nenets Autonomous Okrug: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 11 versions, from 2026-02-18 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region83>
+Законы 2026 · 12 versions, from 2026-02-18 (latest in force: 2026-12-03) · <http://publication.pravo.gov.ru/documents/block/region83>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -75,5 +75,16 @@
 | Закон № 231-оз | [231-oz.md](231-oz.md) | 1 | 2026-11-02 |
 | Закон № 232-оз | [232-oz.md](232-oz.md) | 1 | 2026-11-26 |
 | Закон № 233-оз | [233-oz.md](233-oz.md) | 1 | 2026-11-26 |
+| Закон № 234-оз | [234-oz.md](234-oz.md) | 1 | 2026-12-03 |
+| Закон № 235-оз | [235-oz.md](235-oz.md) | 1 | 2026-12-03 |
+| Закон № 236-оз | [236-oz.md](236-oz.md) | 1 | 2026-12-03 |
 | Закон № 237-оз | [237-oz.md](237-oz.md) | 1 | 2026-11-26 |
+| Закон № 238-оз | [238-oz.md](238-oz.md) | 1 | 2026-12-03 |
 | Закон № 239-оз | [239-oz.md](239-oz.md) | 1 | 2026-11-30 |
+| Закон № 240-оз | [240-oz.md](240-oz.md) | 1 | 2026-12-03 |
+| Закон № 241-оз | [241-oz.md](241-oz.md) | 1 | 2026-12-03 |
+| Закон № 242-оз | [242-oz.md](242-oz.md) | 1 | 2026-12-03 |
+| Закон № 243-оз | [243-oz.md](243-oz.md) | 1 | 2026-12-03 |
+| Закон № 244-оз | [244-oz.md](244-oz.md) | 1 | 2026-12-03 |
+| Закон № 245-оз | [245-oz.md](245-oz.md) | 1 | 2026-12-03 |
+| Закон № 246-оз | [246-oz.md](246-oz.md) | 1 | 2026-12-03 |
