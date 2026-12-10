@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:11:07Z",
+ "generated": "2026-12-10T01:06:55Z",
  "latest": {
   "pravo-nenets|russia/nenets/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1027,
     "source_in_scope": 1027
    },
-   "check_id": "ru-pravo-nenets-20261209T153922Z",
+   "check_id": "ru-pravo-nenets-20261210T003013Z",
    "commits": null,
    "corpus": "russia/nenets/acts",
    "error": null,
-   "finished": "2026-12-09T15:39:52Z",
+   "finished": "2026-12-10T00:30:42Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region83: 1027 law-type documents listed (every page read); 1027 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1027 law-type documents in block region83; newest published 2026-12-03",
    "source": "pravo-nenets",
-   "started": "2026-12-09T15:39:22Z",
+   "started": "2026-12-10T00:30:13Z",
    "unexplained": 0,
    "update": {
     "parts": []
