@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-12T15:08:57Z",
+ "generated": "2026-12-13T15:09:33Z",
  "latest": {
   "pravo-nenets|russia/nenets/acts": {
-   "attempt": 9,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-nenets-20261212T150504Z",
+   "check_id": "ru-pravo-nenets-20261213T150520Z",
    "commits": null,
    "corpus": "russia/nenets/acts",
    "error": "RuntimeError: russia-nenets-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-12T15:05:05Z",
+   "finished": "2026-12-13T15:05:21Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-nenets",
-   "started": "2026-12-12T15:05:04Z",
+   "started": "2026-12-13T15:05:20Z",
    "unexplained": 0,
    "verify": null
   }
