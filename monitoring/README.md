@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Nenets Autonomous Okrug only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-13 15:05 UTC, Nenets Autonomous Okrug: Official Internet Portal of Legal Information (region83): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-14 15:06 UTC, Nenets Autonomous Okrug: Official Internet Portal of Legal Information (region83): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-14 15:06](checks/2026-12.md#ru-pravo-nenets-20261214t150602z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 14:06](checks/2026-12.md#ru-pravo-nenets-20261214t140618z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 13:05](checks/2026-12.md#ru-pravo-nenets-20261214t130541z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 12:06](checks/2026-12.md#ru-pravo-nenets-20261214t120615z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 11:05](checks/2026-12.md#ru-pravo-nenets-20261214t110535z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 10:35](checks/2026-12.md#ru-pravo-nenets-20261214t103505z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 09:05](checks/2026-12.md#ru-pravo-nenets-20261214t090516z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 08:05](checks/2026-12.md#ru-pravo-nenets-20261214t080519z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 05:17](checks/2026-12.md#ru-pravo-nenets-20261214t051731z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 15:05](checks/2026-12.md#ru-pravo-nenets-20261213t150520z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 14:05](checks/2026-12.md#ru-pravo-nenets-20261213t140524z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 13:05](checks/2026-12.md#ru-pravo-nenets-20261213t130524z) | pravo-nenets | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
